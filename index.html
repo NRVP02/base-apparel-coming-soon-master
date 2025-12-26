@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Base Apparel coming soon page</title>
+  <link href="./reset.css" rel="stylesheet">
+  <link href="./styles.css" rel="stylesheet">
+</head>
+<body>
+<main class="card">
+  <!--parte 1-->
+ <div class="flotar">
+  <img src="./assets/images/logo.svg" alt="logo">
+ </div>
+
+<picture class="conten-img">
+  <source media="(max-width:1200px)" srcset="./assets/images/hero-mobile.jpg">
+  <source class="desktop-img" media="(min-width:1201px)" 
+  width="460px" height="600px"  srcset="./assets/images/hero-desktop.jpg">
+  <img src="./assets/images/hero-mobile.jpg" alt="image hero">
+</picture>  
+
+<div class="seccion2"> <!--parte 2-->
+  <div class="tilulo">
+    <h1 ><span >We're</span> coming soon</h1>
+  </div>
+ <p class="parrafo">
+  Hello fellow shoppers! We're currently building our new fashion store. 
+  Add your email below to stay up-to-date with announcements and our launch deals.
+ </p> 
+
+ <form  action="">
+   
+  <input type="text" placeholder="Email Address">
+  <p  class="text-error invicible">Pleace provide a valid email</p>
+  <button type="submit"> <img src="./assets/images/icon-arrow.svg" alt="icon arrow"> </button>
+  <img  class="icon-error invicible" src="./assets/images/icon-error.svg" alt="icon error">
+ </form>
+ 
+</div>   
+</main>
+</body>
+<script src="./Main.js"></script>
+</html>
